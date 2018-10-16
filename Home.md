@@ -4,7 +4,7 @@ This is a non-blocking implementation of the CMRI protocols, useful for model ra
 
 What other purposes?  Blinking lights for one.  That was the driver for this library.  I want to control lights from a JMRI/PanelPro screen, and let the Arduino handle the blinking for me, not JMRI.  
 
-What else?  Oh, who knows.  There are probably a whole pile of other things you might want to do.  Play sounds, maybe?  Control other devices that need something closer to "real time" control.   I don't know what you might use this for.  So please, [let me know](mailto:zoo@whitepineroute.org).  Because I would love to hear what you are doing with this code.
+What else?  Oh, who knows.  There are probably a whole pile of other things you might want to do.  Play sounds, maybe?  Control other devices that need something closer to "real time" control.   I don't know what you might use this for.  So please, [let me know](mailto:zoo@blueknobby.com).  Because I would love to hear what you are doing with this code.
 
 
 ## API Overview
